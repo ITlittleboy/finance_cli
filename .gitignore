@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# SQLite 数据库（用户本地数据，不提交）
+finance.db
+
+# 环境变量
+.env
